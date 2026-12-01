@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+nltk
+gensim
+matplotlib
+seaborn
+vaderSentiment
+streamlit
+joblib
